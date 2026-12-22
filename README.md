@@ -4,7 +4,7 @@
 
 You have a phone. What can you investigate with it?
 
-Phone Science is a collection of free, reproducible experiments using everyday technology, smartphone sensors and accessible scientific tools. This repository accompanies the [YouTube channel](https://youtube.com/@justinbilyeu4758). It is a laboratory notebook and resource library, not an app.
+Phone Science is a collection of free, reproducible experiments using everyday technology, smartphone sensors and accessible scientific tools. This repository accompanies the [YouTube channel](https://youtube.com/@phone-science). It is a laboratory notebook and resource library, not an app.
 
 ## Experiments
 
